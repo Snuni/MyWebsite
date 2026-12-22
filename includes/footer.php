@@ -35,23 +35,37 @@
             </div>
         </div>
 
-        <!-- Nachweis / Zertifiziertes Logo (bewusste helle Plakette für Farbtreue) -->
+        <!-- Nachweis / Zertifiziertes Logo & offizielle Verlinkung -->
         <div class="py-6 border-b border-slate-800/70 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div class="space-y-1">
                 <div class="text-slate-200 font-semibold font-sans tracking-wide">QUALIFIKATION &amp; FÖRDERPROGRAMME</div>
                 <div class="text-[11px] text-slate-400">
-                    Zertifizierungsnachweis für Förderprogramme des Bundes.
+                    Offizielles Verzeichnis:
+                    <a
+                        href="https://www.energie-effizienz-experten.de/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-sky-400 hover:text-sky-300 underline underline-offset-4 transition-colors"
+                    >
+                        energie-effizienz-experten.de
+                    </a>
                 </div>
             </div>
 
-            <div class="bg-white rounded-sm px-4 py-2.5 border border-slate-200/80 shrink-0 self-start sm:self-auto">
+            <a
+                href="https://www.energie-effizienz-experten.de/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Energieeffizienz-Experten für Förderprogramme des Bundes"
+                class="bg-white rounded-sm px-4 py-2.5 border border-slate-200/80 hover:border-sky-300 transition-colors shrink-0 self-start sm:self-auto"
+            >
                 <img
                     src="img/EE_EnergieeffizienzExperten_Logo.jpg"
                     alt="Energieeffizienz-Experten für Förderprogramme des Bundes"
                     class="h-10 w-auto object-contain"
                     loading="lazy"
                 >
-            </div>
+            </a>
         </div>
 
         <div class="pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-[11px] text-slate-500">
