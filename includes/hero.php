@@ -342,7 +342,7 @@
       <span>Ingenieurbüro Idrizi · Weil der Stadt</span>
       <span class="hero-status">
         <span class="hero-status-dot" aria-hidden="true"></span>
-        (in Kürze) Energie-Effizienz-Experte (BAFA / KfW)
+        Energie-Effizienz-Experte (BAFA / KfW)
       </span>
     </div>
 
