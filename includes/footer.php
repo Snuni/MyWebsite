@@ -35,6 +35,25 @@
             </div>
         </div>
 
+        <!-- Nachweis / Zertifiziertes Logo (bewusste helle Plakette für Farbtreue) -->
+        <div class="py-6 border-b border-slate-800/70 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div class="space-y-1">
+                <div class="text-slate-200 font-semibold font-sans tracking-wide">QUALIFIKATION &amp; FÖRDERPROGRAMME</div>
+                <div class="text-[11px] text-slate-400">
+                    Zertifizierungsnachweis für Förderprogramme des Bundes.
+                </div>
+            </div>
+
+            <div class="bg-white rounded-sm px-4 py-2.5 border border-slate-200/80 shrink-0 self-start sm:self-auto">
+                <img
+                    src="img/EE_EnergieeffizienzExperten_Logo.jpg"
+                    alt="Energieeffizienz-Experten für Förderprogramme des Bundes"
+                    class="h-10 w-auto object-contain"
+                    loading="lazy"
+                >
+            </div>
+        </div>
+
         <div class="pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-[11px] text-slate-500">
             <div>&copy; <?php echo date('Y'); ?> Ingenieurbüro Idrizi. Alle Rechte vorbehalten.</div>
             <div>Normgerechte Gebäude- &amp; Sanierungsplanung</div>
