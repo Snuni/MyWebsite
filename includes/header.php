@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Energieberatung & iSFP in Weil der Stadt | Ingenieurbüro Idrizi</title>
+    <title>Energieberatung &amp; iSFP in Weil der Stadt | Ingenieurbüro Idrizi</title>
     <meta name="description" content="Geförderte Energieberatung (iSFP) durch M.Sc. Ingenieur Sinan Idrizi in Weil der Stadt.">
 
     <!-- Strukturierte Daten für Google (LocalBusiness) -->
@@ -78,17 +78,24 @@
 
     <!-- Header / Navigation -->
     <header class="sticky top-0 z-50 bg-[#0B0F17]/90 backdrop-blur-md border-b border-brand-border/60">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <a href="#" class="flex items-center gap-3 group py-2">
-                <img src="img/logo.png" alt="Ingenieurbüro Idrizi Logo" class="h-10 w-auto object-contain">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+            <a href="index.php" class="inline-flex items-baseline gap-2.5 py-2 whitespace-nowrap group">
+                <span class="text-base sm:text-lg font-semibold tracking-tight text-white group-hover:text-slate-200 transition-colors">
+                    Idrizi
+                </span>
+                <span class="text-[11px] sm:text-xs font-mono-tech uppercase tracking-[0.16em] text-slate-400">
+                    Ingenieurbüro
+                </span>
             </a>
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+
+            <nav aria-label="Hauptnavigation" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
                 <a href="#leistungen" class="hover:text-white transition-colors">Leistungen</a>
                 <a href="#rechner" class="hover:text-white transition-colors">Rechner</a>
                 <a href="#kontakt" class="hover:text-white transition-colors">Kontakt</a>
             </nav>
-            <a href="#kontakt" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-xs font-mono-tech font-semibold text-white bg-brand-slate border border-brand-border hover:border-brand-crimson hover:bg-brand-crimson/10 rounded transition-all">
-                <i class="fa-solid fa-calculator text-brand-crimson"></i>
+
+            <a href="#kontakt" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-xs font-mono-tech font-semibold text-white bg-brand-slate border border-brand-border hover:border-brand-crimson hover:bg-brand-crimson/10 rounded transition-all whitespace-nowrap">
+                <i class="fa-solid fa-calculator text-brand-crimson" aria-hidden="true"></i>
                 PROJEKT ANFRAGEN
             </a>
         </div>
